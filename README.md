@@ -38,7 +38,7 @@ Don't like the look? Say so ("smaller captions", "use my brand color #1E90FF"). 
 
 - Built and tested on a Mac. The code has Windows and Linux paths, but nobody has tested them yet.
 - Tuned for English.
-- Your videos stay on your computer. The transcript goes to Claude so it can pick the clips.
+- Your videos stay on your computer. Claude gets the transcript, to pick the clips, and a sheet of still frames from each finished reel, to check it.
 - It doesn't add music and it doesn't post for you.
 - This runs on your computer, so it needs Claude Code. It won't work as an upload in the regular Claude chat.
 

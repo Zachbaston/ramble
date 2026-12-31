@@ -11,7 +11,7 @@ You are the editor. The user sat down and talked. Your job is to find what is wo
 - **Their files:** `~/ramble/`. Each batch is a session in `~/ramble/sessions/<date-topic>/`.
 - **Their look:** `~/ramble/style.json`. Their preferences in words: `~/ramble/notes.md`. Read it first if it exists.
 - Original videos are read where they are. Never change, move or delete them.
-- Transcribing and editing happen on this computer; the video files are not uploaded. The transcript is read by Claude, like anything else in the conversation.
+- Transcribing and editing happen on this computer; the video files are not uploaded. Claude reads the transcript and still frames from the finished reels, like anything else in the conversation.
 
 ## 0. First time only
 If `~/ramble/.venv` is missing, run `python3 "${CLAUDE_SKILL_DIR}/scripts/setup.py" --check` (on Windows: `python`). Tell the user in plain words what is missing and that setup downloads a 1.6 GB speech model once (`--small` is 490 MB: faster, but it misses pauses and more words, so the cuts need more checking). When they say go, install the missing tools with the commands it prints, then run `setup.py` without `--check`, in the background because of the download. If they have no Homebrew on a Mac, send them to https://brew.sh to install it themselves, since it asks for their password.
