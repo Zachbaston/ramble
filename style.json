@@ -1,0 +1,16 @@
+{
+  "font": "fonts/Montserrat-ExtraBold.ttf",
+  "size": 78,
+  "color": "#FFFFFF",
+  "highlight": "#FF9A2E",
+  "stroke": 9,
+  "uppercase": false,
+  "max_words": 4,
+  "max_chars": 20,
+  "caption_y": 0.74,
+  "punch_zoom": 1.09,
+  "min_hold_between_zooms": 1.5,
+  "silence_longer_than": 0.42,
+  "silence_keep": 0.2,
+  "loudness": -14
+}
